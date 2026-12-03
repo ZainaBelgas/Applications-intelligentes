@@ -1,0 +1,35 @@
+name: rendu
+
+on:
+  push:
+    branches: [main]
+    paths: ["tp/TP7/**", ".github/workflows/rendu.yml"]
+  pull_request:
+    paths: ["tp/TP7/**", ".github/workflows/rendu.yml"]
+
+jobs:
+  marwa:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: tp/TP7/marwa/maintai-prod
+    steps:
+      - uses: actions/checkout@v5
+      - name: Verifier les fichiers du rendu
+        run: |
+          test -f ../COMPTE_RENDU.md
+          test -f compose.yaml
+          test -f .env
+          test -f data/sensors.csv
+          test -f models/model.joblib
+      - name: Verifier compose.yaml
+        run: docker compose config --quiet
+      - name: docker compose pull
+        run: docker compose pull
+      - name: docker compose up
+        run: docker compose up -d
+      - name: L'API repond
+        run: curl -fsS --retry 15 --retry-delay 3 --retry-all-errors http://localhost:8000/docs > /dev/null
+      - name: Arreter
+        if: always()
+        run: docker compose down
