@@ -12,24 +12,17 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: tp/TP7/marwa/maintai-prod
+        working-directory: tp/TP7/marwa
     steps:
       - uses: actions/checkout@v5
-      - name: Verifier les fichiers du rendu
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - name: Verifier les fichiers a rendre
         run: |
-          test -f ../COMPTE_RENDU.md
-          test -f compose.yaml
-          test -f .env
-          test -f data/sensors.csv
-          test -f models/model.joblib
-      - name: Verifier compose.yaml
-        run: docker compose config --quiet
-      - name: docker compose pull
-        run: docker compose pull
-      - name: docker compose up
-        run: docker compose up -d
-      - name: L'API repond
-        run: curl -fsS --retry 15 --retry-delay 3 --retry-all-errors http://localhost:8000/docs > /dev/null
-      - name: Arreter
-        if: always()
-        run: docker compose down
+          test -f COMPTE_RENDU.md
+          test -f ci.yml
+          test -f maintai/api/main.py
+          test -f maintai/drift.py
+      - name: Verifier la syntaxe Python
+        run: python -m py_compile maintai/api/main.py maintai/drift.py
