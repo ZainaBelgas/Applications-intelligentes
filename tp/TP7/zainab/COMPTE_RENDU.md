@@ -251,7 +251,7 @@ L'image est publiée sur GHCR par la CI à chaque tag `v*` et tirée par `docker
 ## 8. Le rendu Git
 
 - Projet complet (code, tests, Docker, `deploy/`, ADR, workflow) : https://github.com/ZainaBelgas/Applications-intelligentes_TP7_TEST (dossier `tp/tp7`, workflow dans `.github/workflows/ci.yml`)
-- Dépôt du groupe, mes deux fichiers (`README.md` : ce compte rendu, `ci.yml` : copie du workflow) : https://github.com/ZainaBelgas/Applications-intelligentes/tree/main/tp/tp7/zainab (branche `zainab-tp7-rendu`)
+- Dépôt du groupe, mes deux fichiers (`COMPTE_RENDU.md` : ce compte rendu, `ci.yml` : copie du workflow) : https://github.com/ZainaBelgas/Applications-intelligentes/tree/main/tp/TP7/zainab
 - Pull requests du TP dans le dépôt du groupe : sprint 1 : https://github.com/ZainaBelgas/Applications-intelligentes/pull/5 ; sprint 2 : https://github.com/ZainaBelgas/Applications-intelligentes/pull/6 ; version 0.5.1 : https://github.com/ZainaBelgas/Applications-intelligentes/pull/7 ; compte rendu et ADR : https://github.com/ZainaBelgas/Applications-intelligentes/pull/8
 - La CI est verte sur la pull request : oui pour les PR #6 (après correction), #7 et #8
 - Le tag `tp7` existe sur GitHub : non. Il devait être posé après l'essai entre deux PC, qui n'a pas été réalisé. Tags publiés : `v0.5.0` (`2a03ccf`) et `v0.5.1` (`a5b5e03`)
