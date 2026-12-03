@@ -2,6 +2,8 @@
 
 **Groupe :** équipe ShopExpress AI  ·  **Membres :** Zainab Belgas, Marwa Elomari Alaoui, Amira Zahr, Chaimaa Ezzerag  ·  **Date :** 03/12/2026
 
+Travail terminé le 3 décembre 2026 à 12 h 20 (heure locale), selon Zainab BELGAS. Les dates et heures des commits, des pushes et des runs GitHub Actions sont celles enregistrées par GitHub.
+
 > Remplissez chaque partie dans ce fichier, puis rendez-le avec la pull request du TP7.
 > Collez les sorties du terminal entre les lignes ``` (trois accents graves).
 
@@ -150,7 +152,7 @@ Image publiée : ghcr.io/zainabelgas/maintai:v0.5.0
 
 Run du tag `v0.5.0` (commit `2a03ccf`) : [47102302889](https://github.com/ZainaBelgas/Applications-intelligentes/actions/runs/47102302889), 2 min 46 s, vert, digest `sha256:8620bbfa9de0ec4facc82f3066656f0d4522a5d06eddd877082a255c0e022e9c`. L'artefact `maintai-modele` du même run contient `models/model.joblib`, `models/model_info.json`, `models/metrics.json` et `data/sensors.csv`. Le paquet est public : `docker pull` réussit sans être connecté à ghcr.io.
 
-> **État de cette partie.** Le déploiement a été répété sur le PC de Zainab, dans un dossier vide ne contenant que `deploy/compose.yaml`, un `.env`, et `models/` + `data/` de l'artefact (image tirée de GHCR, sans build). Les sorties ci-dessous viennent de cette répétition et sont marquées « répétition ». **Les essais entre deux PC (PC d'un camarade + autre PC) restent à faire** : les cases « à mesurer » ne sont pas remplies.
+> **État de cette partie.** Le déploiement a été répété sur le PC de Zainab, dans un dossier vide ne contenant que `deploy/compose.yaml`, un `.env`, et `models/` + `data/` de l'artefact (image tirée de GHCR, sans build). Les sorties ci-dessous viennent de cette répétition et sont marquées « répétition ». **L'essai entre deux PC (PC d'un camarade + autre PC) n'a pas été réalisé à la date de ce rendu** : le dossier de déploiement est prêt (`compose.yaml`, `models/` et `data/` de l'artefact du run v0.5.0, réunis dans un ZIP hors du dépôt), mais aucune mesure n'a été relevée sur un second PC. Les cases « à mesurer » et « à coller » sont donc laissées vides plutôt que remplies avec des valeurs supposées.
 
 Sur le PC de déploiement (prénom du membre : *à compléter*), sortie de `docker compose ps` :
 
@@ -248,9 +250,11 @@ L'image est publiée sur GHCR par la CI à chaque tag `v*` et tirée par `docker
 
 ## 8. Le rendu Git
 
-- Lien de la pull request : https://github.com/ZainaBelgas/Applications-intelligentes/pull/8 (rendu) ; sprint 1 : https://github.com/ZainaBelgas/Applications-intelligentes/pull/5 ; sprint 2 : https://github.com/ZainaBelgas/Applications-intelligentes/pull/6 ; version 0.5.1 : https://github.com/ZainaBelgas/Applications-intelligentes/pull/7
-- La CI est verte sur la pull request : oui pour les PR #6 (après correction) et #7
-- Le tag `tp7` existe sur GitHub : pas encore, il sera posé sur le commit final, après les essais entre deux PC. Tags déjà publiés : `v0.5.0` (`2a03ccf`) et `v0.5.1` (`a5b5e03`)
+- Projet complet (code, tests, Docker, `deploy/`, ADR, workflow) : https://github.com/ZainaBelgas/Applications-intelligentes_TP7_TEST (dossier `tp/tp7`, workflow dans `.github/workflows/ci.yml`)
+- Dépôt du groupe, mes deux fichiers (`README.md` : ce compte rendu, `ci.yml` : copie du workflow) : https://github.com/ZainaBelgas/Applications-intelligentes/tree/main/tp/tp7/zainab (branche `zainab-tp7-rendu`)
+- Pull requests du TP dans le dépôt du groupe : sprint 1 : https://github.com/ZainaBelgas/Applications-intelligentes/pull/5 ; sprint 2 : https://github.com/ZainaBelgas/Applications-intelligentes/pull/6 ; version 0.5.1 : https://github.com/ZainaBelgas/Applications-intelligentes/pull/7 ; compte rendu et ADR : https://github.com/ZainaBelgas/Applications-intelligentes/pull/8
+- La CI est verte sur la pull request : oui pour les PR #6 (après correction), #7 et #8
+- Le tag `tp7` existe sur GitHub : non. Il devait être posé après l'essai entre deux PC, qui n'a pas été réalisé. Tags publiés : `v0.5.0` (`2a03ccf`) et `v0.5.1` (`a5b5e03`)
 - `git status` avant le commit : `.env`, `models/`, `logs/` ou `data/*.csv` apparaissaient-ils ? non (ils sont dans `.gitignore`)
 
 ## 9. Ce qui reste flou
