@@ -1,6 +1,6 @@
 # Compte rendu · TP7 : intégration continue, surveillance et déploiement
 
-**Groupe :** G1 ·  **Membres :** Marwa El Omari Alaoui, **Date :** 15:30   ·  **Date :** 03/12/2026
+**Groupe :** G1  ·  **Membres :** Marwa El Omari Alaoui  ·  **Date :** 03/12/2026  ·  **Heure :** 15:30
 
 > Dépôt du TP : https://github.com/marwaelomarialaoui/session-9 (dossier `TP/TP7`)
 
