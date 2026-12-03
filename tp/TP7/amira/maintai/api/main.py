@@ -44,11 +44,12 @@ app.add_middleware(
 )
 
 
+
 @app.middleware("http")
 async def log_requests(request: Request, call_next):
     """Chaque requête : une ligne dans le journal et un passage dans les compteurs."""
     start = time.perf_counter()
-    status_code = 500  # si call_next lève une exception, c'est une erreur serveur
+    status_code = 500  # si call_next lève une exception, la requête compte comme une erreur serveur
     try:
         response = await call_next(request)
         status_code = response.status_code
