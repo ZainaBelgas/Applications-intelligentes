@@ -114,6 +114,34 @@ Le nom complet de l'image publiée (dernière ligne de l'étape « Publier l'ima
 ghcr.io/marwaelomarialaoui/maintai:v0.5.0
 ```
 
+Déploiement comme demandé au tableau : dossier `maintai-prod` (data, models, `.env`, `compose.yaml`), puis dans le terminal de ce dossier :
+
+```
+PS C:\Users\PC\maintai-prod> docker compose pull
+ ✔ Image ghcr.io/marwaelomarialaoui/maintai:v0.5.1 Pulled        84.6s
+PS C:\Users\PC\maintai-prod> docker compose up -d
+ ✔ Container maintai-prod-api-1 Started
+ ✔ Container maintai-prod-ui-1  Started
+```
+
+Puis dans le terminal du projet (`TP/TP7`, venv activé) :
+
+```
+python -m maintai.simulate --key marwa2004
+50 relevés envoyés à http://localhost:8000 : 10 alertes
+python -m maintai.simulate --url http://192.168.28.59:8000 --key marwa2004 --hotter 15
+50 relevés envoyés à http://192.168.28.59:8000 : 16 alertes
+$env:MAINTAI_LOG_DIR = "C:\Users\PC\maintai-prod\logs"
+python -m maintai.drift
+100 relevés reçus, comparés à 5000 relevés d'entraînement
+  temperature_c    écart  0.73   DÉRIVE
+  vibration_mm_s   écart  0.06   ok
+  load_pct         écart  0.02   ok
+  runtime_hours    écart  0.12   ok
+```
+
+(0.73 : le journal du déploiement mélange ici 50 relevés chauds et 50 relevés normaux ; avec seulement les relevés chauds, l'écart était de 1.48.)
+
 Sur le PC de déploiement (prénom du membre : Marwa), sortie de `docker compose ps` :
 
 ```
