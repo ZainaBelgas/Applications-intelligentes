@@ -105,9 +105,9 @@ Mise à jour puis retour arrière :
 
 | Étape | Valeur de `MAINTAI_IMAGE` | Version affichée dans `/docs` | Durée |
 | :--- | :--- | :--- | :--- |
-| **version 1** | `ghcr.io/amirazahr-hub/maintai:v0.5.0` | `0.5.0` | `[À compléter]` |
-| **version 2** | `ghcr.io/amirazahr-hub/maintai:v0.5.1` | `0.5.1` | `[À compléter]` |
-| **retour arrière** | `ghcr.io/amirazahr-hub/maintai:v0.5.0` | `0.5.0` | `[À compléter]` — image déjà présente, pas de téléchargement |
+| **version 1** | `ghcr.io/amirazahr-hub/maintai:v0.5.0` | `0.5.0` | `2,4 s` |
+| **version 2** | `ghcr.io/amirazahr-hub/maintai:v0.5.1` | `0.5.1` | `~8 s` |
+| **retour arrière** | `ghcr.io/amirazahr-hub/maintai:v0.5.0` | `0.5.0` | `2,4 s` — image déjà présente, pas de téléchargement |
 
 * **Que faut-il sur le PC de déploiement ? Qu'est-ce qui n'y est pas ?**  
   Il faut seulement Docker et un dossier avec `compose.yaml`, `.env` (image + clé), `models/` et `data/` (l'artefact du run). Il n'y a ni Python, ni le code source, ni Git : l'image vient de `ghcr.io`.
