@@ -1,0 +1,65 @@
+﻿# IntÃ©gration continue de MaintAI (TP7).
+# GitHub ne lit ce fichier qu'Ã  la racine du dÃ©pÃ´t : .github/workflows/ci.yml
+# Ã€ chaque push sur main et Ã  chaque pull request : lint, entraÃ®nement, tests, image Docker.
+# Ã€ chaque tag v* (v0.5.0, v0.5.1...) : l'image est en plus publiÃ©e sur ghcr.io.
+
+name: ci
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+defaults:
+  run:
+    working-directory: tp/tp7          # le projet est dans ce dossier du dÃ©pÃ´t
+
+jobs:
+  test:
+    runs-on: ubuntu-latest             # une machine Linux neuve, prÃªtÃ©e par GitHub
+    steps:
+      - uses: actions/checkout@v5      # 1. rÃ©cupÃ©rer le code du commit
+      - uses: actions/setup-python@v6  # 2. installer Python, comme sur nos PC
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: tp/tp7/requirements.txt
+      # TODO sprint 1 : une ligne Â« - run: ... Â» par commande, dans cet ordre
+      #   3. installer requirements.txt, puis le package en mode Ã©ditable
+      #   4. ruff check maintai tests ui
+      #   5. gÃ©nÃ©rer les donnÃ©es, puis entraÃ®ner le modÃ¨le
+      #   6. lancer les tests
+      - run: pip install -r requirements.txt
+      - run: pip install -e .
+      - run: ruff check maintai tests ui
+      - run: python -m maintai.dataset
+      - run: python -m maintai.train
+      - run: python -m pytest
+      - uses: actions/upload-artifact@v6       # 7. le modÃ¨le produit, tÃ©lÃ©chargeable depuis la page du run
+        with:
+          name: maintai-modele
+          path: |
+            tp/tp7/models/
+            tp/tp7/data/sensors.csv
+
+  image:
+    # TODO sprint 1 : ce job ne doit dÃ©marrer que si le job test est vert (needs)
+    needs: test
+    runs-on: ubuntu-latest
+    # TODO sprint 1 : permissions : lire le code (contents), Ã©crire les paquets (packages)
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v5
+      - run: docker build -t maintai:ci .
+      - name: Publier l'image (tags v* seulement)
+        # TODO sprint 1 : seulement pour un tag v* (condition if: sur github.ref)
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: |
+          IMAGE=ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/maintai:${GITHUB_REF_NAME}
+          echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+          docker tag maintai:ci "$IMAGE"
+          docker push "$IMAGE"
+          echo "Image publiÃ©e : $IMAGE"
