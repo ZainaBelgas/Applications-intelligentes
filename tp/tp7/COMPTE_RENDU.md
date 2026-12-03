@@ -248,7 +248,7 @@ L'image est publiée sur GHCR par la CI à chaque tag `v*` et tirée par `docker
 
 ## 8. Le rendu Git
 
-- Lien de la pull request : PR_RENDU (rendu) ; sprint 1 : https://github.com/ZainaBelgas/Applications-intelligentes/pull/5 ; sprint 2 : https://github.com/ZainaBelgas/Applications-intelligentes/pull/6 ; version 0.5.1 : https://github.com/ZainaBelgas/Applications-intelligentes/pull/7
+- Lien de la pull request : https://github.com/ZainaBelgas/Applications-intelligentes/pull/8 (rendu) ; sprint 1 : https://github.com/ZainaBelgas/Applications-intelligentes/pull/5 ; sprint 2 : https://github.com/ZainaBelgas/Applications-intelligentes/pull/6 ; version 0.5.1 : https://github.com/ZainaBelgas/Applications-intelligentes/pull/7
 - La CI est verte sur la pull request : oui pour les PR #6 (après correction) et #7
 - Le tag `tp7` existe sur GitHub : pas encore, il sera posé sur le commit final, après les essais entre deux PC. Tags déjà publiés : `v0.5.0` (`2a03ccf`) et `v0.5.1` (`a5b5e03`)
 - `git status` avant le commit : `.env`, `models/`, `logs/` ou `data/*.csv` apparaissaient-ils ? non (ils sont dans `.gitignore`)
