@@ -1,6 +1,5 @@
 
 """API MaintAI : expose le modèle de prédiction de panne.
-
 Lancement : uvicorn maintai.api.main:app --reload
 """
 import time
