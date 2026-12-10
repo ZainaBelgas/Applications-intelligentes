@@ -1,6 +1,6 @@
 # Compte rendu · TP8 — Un LLM dans MaintAI et la recherche par le sens
 
-**Groupe :** Zainab BELGAS - Chaimaa Ezzerag - Ayoub lafdaigui
+**Groupe :** Zainab BELGAS - Chaimaa Ezzerag
 **Membres :** Zainab BELGAS  
 **Date :** 10 décembre 2026
 
