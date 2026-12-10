@@ -1,6 +1,6 @@
 # Compte rendu · TP8, partie 1 : un LLM dans MaintAI, et la recherche par le sens
 
-**Groupe :** G1  ·  **Membres :** Amira Zahr  ·  **Date :** 10/12/2026
+**Groupe :** G1  ·  **Membres :** Amira Zahr  ·  **Date :** 10/12/2026   ·  **Heures :** 11:45 · 
 
 > Mesures faites sur notre PC (Ollama, qwen2.5:1.5b et qwen3-embedding:0.6b).
 
