@@ -165,9 +165,7 @@ Voir `docs/adr/007-taille-des-morceaux.md`.
 4. **Un score de 0,40, est-ce une bonne correspondance ?** Pas en soi. Le score est relatif au modèle et au corpus : on l'a vu, une phrase sans rapport donne déjà environ 0,38, et deux phrases voisines environ 0,63. Ce qui compte, c'est le rang du bon morceau (d'où hit@k) et l'écart avec les autres scores. Un seuil absolu se calibre sur des questions de test.
 
 ## 6. Le rendu Git
-
-Branche `tp8` : pull request pas encore ouverte, CI pas encore lancée.
-
+https://github.com/ZainaBelgas/Applications-intelligentes/blob/tp8-amira/tp/Tp8/Amira
 ## 7. Ce qui reste flou
 
 Comment faire pour que chaque morceau garde le titre de son document, et est-ce que cela améliore hit@3 ?
