@@ -213,9 +213,10 @@ Il faut regarder le classement et lire le passage. Dans notre essai sur les chif
 
 ## 6. Rendu Git
 
-- Branche de travail : [à renseigner après vérification].
-- Commits : [indiquer les commits du TP8].
-- Pull request : [ajouter le lien].
+- Branche de dépôt : `main`.
+- Compte rendu : [`tp/Tp8/Zainab/COMPTE_RENDU.md`](https://github.com/ZainaBelgas/Applications-intelligentes/blob/main/tp/Tp8/Zainab/COMPTE_RENDU.md).
+- Commits du compte rendu : `79314c9` (dépôt des fichiers), `9ed0e73` et `74946da` (mise à jour des membres).
+- Pull request : [PR nº 12 du TP8](https://github.com/ZainaBelgas/Applications-intelligentes/pull/12), fusionnée de `tp8-amira` vers `main`. Les fichiers du dossier `Zainab` ont été déposés séparément sur `main`.
 - Tests en local : **73 tests réussis**.
-- État de la CI GitHub : [à renseigner après exécution].
-- Tag `tp8` : [à renseigner après la fusion].
+- CI GitHub : aucun résultat affiché pour le commit `74946da`.
+- Tag `tp8` : absent du dépôt au moment de la vérification.
