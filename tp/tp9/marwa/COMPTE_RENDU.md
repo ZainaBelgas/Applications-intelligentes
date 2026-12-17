@@ -1,6 +1,6 @@
 # Compte rendu · TP9, partie 2 : un assistant qui répond, cite et se défend
 
-**Groupe :** G1  ·  **Membre :** Marwa El Omari Alaoui  ·  **Date :** 17/12/2026  ·  **Heure de début :** 12:40
+**Groupe :** G1  ·  **Membre :** Marwa El Omari Alaoui  ·  **Date :** 17/12/2026  ·  **Heure de début :** 12:43
 
 
 > Remplissez chaque partie dans ce fichier, puis rendez-le avec la pull request du TP9.
