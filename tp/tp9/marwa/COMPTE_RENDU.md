@@ -2,9 +2,6 @@
 
 **Groupe :** G1  ·  **Membre :** Marwa El Omari Alaoui  ·  **Date :** 17/12/2026  ·  **Heure de début :** 12:40
 
-> Remplissez chaque partie dans ce fichier, puis rendez-le avec la pull request du TP9.
-> Collez les sorties du terminal entre les lignes ``` (trois accents graves).
-> Quand une partie demande une **prédiction**, écrivez-la **avant** d'exécuter, et ne la corrigez pas ensuite.
 
 ---
 
