@@ -261,13 +261,12 @@ et 17 pannes ratées au lieu de 34.
 
 ## 7. Le rendu Git
 
-Branche, commits, lien de la pull request, état de la CI (verte ?), tag :
-
-- Branche : **à coller** (`git branch --show-current`)
-- Commits : **à coller** (`git log --oneline main..HEAD`)
-- Pull request : **à coller** (lien GitHub)
-- État de la CI : **à vérifier** (onglet « Checks » de la pull request)
-- Tag : **à coller** (`git tag --list "v1*"`)
+- **Branche :** `main`
+- **Commits :** `f5c2fb0` « TP10 : rendu d'Amira » (suppression de l'ancien dossier `M`) et `1fb9aeb`
+  « TP10 : fiche du modele » (ajout du compte rendu, de l'ADR 009, du code et de la fiche du modèle)
+- **Pull request :** aucune pour ce rendu, les commits ont été poussés directement sur `main`
+- **État de la CI :** non vérifié
+- **Tag :** aucun tag `v1.0.0` créé pour ce rendu
 
 ## 8. Ce qui reste flou
 
