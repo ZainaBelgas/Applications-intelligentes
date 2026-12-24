@@ -263,12 +263,11 @@ et 17 pannes ratées au lieu de 34.
 
 Branche, commits, lien de la pull request, état de la CI (verte ?), tag :
 
-- Branche : **à coller** (`git branch --show-current`)
-- Commits : **à coller** (`git log --oneline main..HEAD`)
-- Pull request : **à coller** (lien GitHub)
-- État de la CI : **à vérifier** (onglet « Checks » de la pull request)
-- Tag : **à coller** (`git tag --list "v1*"`)
-
+- Dépôt : https://github.com/ZainaBelgas/Applications-intelligentes
+- Dossier : tp/Tp10/amira
+- Branche : tp10-amira
+- Pull request :(https://github.com/ZainaBelgas/Applications-intelligentes/edit/main/tp/Tp10/amira/amira)
+- Tests : 133 passed en local, dans le projet complet. La CI du dépôt ne teste pas encore le TP10.
 ## 8. Ce qui reste flou
 
 - Le seuil 0,15 a été choisi et mesuré sur le même jeu de test. Faut-il un jeu de validation séparé, ou une validation
