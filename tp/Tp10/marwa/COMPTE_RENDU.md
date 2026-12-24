@@ -1,6 +1,6 @@
 # TP10 — MaintAI 1.0.0
 
-**Marwa elomari alaoui** | 24 décembre 2026  **Heure :** 12:30· MaintAI · Données synthétiques
+**Marwa elomari alaoui** | **Date :**  24 décembre 2026 · **Heure :** 12:30 · MaintAI · Données synthétiques
 ## 1. État initial
 
 
@@ -263,10 +263,10 @@ L’[ADR 009](adr/009-seuil-par-le-cout.md) retient 0,15. Le rappel de 87,5 % et
 
 Dépôt : https://github.com/ZainaBelgas/Applications-intelligentes, dossier `tp/Tp10/marwa`, branche `tp10-marwa`.
 
-Lien de la pull request : [À COMPLÉTER après le push]
+Lien de la pull request : https://github.com/ZainaBelgas/Applications-intelligentes/pull/13
 
 Les tests ont été lancés en local, dans le projet complet. La CI du dépôt ne teste pas encore le TP10, et l'image `v1.0.0` n'est pas publiée depuis cette branche.
 
-## 8. Point à approfondir
+## 8. Ce qui reste flou
 
-Combien de relevés récents faut-il pour confirmer que l’écart de 6 000 DH entre 0,10 et 0,15 se maintient sur un autre lot ?
+J'ai compris pourquoi on prend 0,15, mais je ne sais pas trop quoi faire si les coûts changent. Est-ce qu'il faut juste recalculer le seuil, ou aussi réentraîner le modèle ?
